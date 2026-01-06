@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "807922091066",
+    "project_id": "betboom-random",
+    "storage_bucket": "betboom-random.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:807922091066:android:ae7c91233bb7399189e103",
+        "android_client_info": {
+          "package_name": "com.bbetboomrraanddomm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFC8e_Kh_nXun7SufuXKBFlEA_10b7rXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
