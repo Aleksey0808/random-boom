@@ -3,7 +3,7 @@
     "name": "Random Boom",
     "slug": "randomboom", 
     "scheme": "randomboom",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "default",
     "icon": "./assets/logoIos.png",
     "userInterfaceStyle": "light",
